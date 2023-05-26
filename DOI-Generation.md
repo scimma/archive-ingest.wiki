@@ -33,7 +33,7 @@ Group administrators provide these lists and are responsible for acting on behal
 
 Each message may contain a header that specifies all the metadata required for the DOI generation. This per-message header provides a way for individual messages in a topic to have unique authorship and license declaration. The entity providing this information acts on behalf of the ultimate licensor.
 
-Changes to this configuration (can?/cannot?) be applied to DOIs that have been created by SciMMA on behalf of the Licensor. 
+Changes to this configuration (can?/cannot?) be applied to DOIs created by SciMMA on behalf of the Licensor. DOIs for messages created in the past are created with the authorship and license (in effect at that time? or Currently in effect).
 
 
 ## Request and generation workflow
